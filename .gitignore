@@ -1,0 +1,23 @@
+# Dependências
+node_modules/
+
+# Cypress artifacts
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+
+# Logs e arquivos de debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+cypress/e2e/debug_output.txt
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Configurações de IDE locales
+.vscode/
+.idea/
