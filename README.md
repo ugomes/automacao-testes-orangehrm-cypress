@@ -37,6 +37,22 @@ testorangeHRM/
 
 ---
 
+## 🤖 Skills de IA Customizadas (Custom AI Skills)
+
+Este repositório está equipado com **Custom Skills** (localizadas no diretório [`skills/`](file:///d:/Estudo_QA/testorangeHRM/skills)) projetadas para guiar assistentes de IA no desenvolvimento de testes Cypress robustos e alinhados às melhores práticas do projeto:
+
+*   **[`cypress-author`](file:///d:/Estudo_QA/testorangeHRM/skills/cypress-author/SKILL.md)**:
+    *   **Objetivo:** Criação, modificação e correção de testes Cypress.
+    *   **Quando usar:** Solicitações de escrita de novos arquivos de teste (`.cy.js`), adição de novos cenários de testes E2E ou de componente e correção de testes quebrados ou instáveis (*flaky tests*).
+*   **[`cypress-docs`](file:///d:/Estudo_QA/testorangeHRM/skills/cypress-docs/SKILL.md)**:
+    *   **Objetivo:** Pesquisa estruturada e consulta na documentação oficial do Cypress (priorizando formatos otimizados para LLM).
+    *   **Quando usar:** Esclarecimento de sintaxe de comandos (ex: `cy.intercept`), validação de suporte a recursos de rede, configurações de ciclo de vida e asserções específicas.
+*   **[`cypress-explain`](file:///d:/Estudo_QA/testorangeHRM/skills/cypress-explain/SKILL.md)**:
+    *   **Objetivo:** Revisão passiva, explicação pedagógica e diagnóstico de testes existentes.
+    *   **Quando usar:** Solicitação de revisões de código (*code review*), explicações sobre como funciona um determinado teste ou conceituação da arquitetura sem realizar edições no código.
+
+---
+
 ## 🚀 Como Começar
 
 ### Pré-requisitos
